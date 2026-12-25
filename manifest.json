@@ -1,0 +1,1410 @@
+{
+  "volume": {
+    "number": 36,
+    "repo": "engineering-mysteries-archive-36",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-36.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-Archive-36.zip",
+    "zip_sha256": "1cab325417d19a58d11da70bc2f361e98e29caad2b7d9ff3edcce2bf8afd6c1a",
+    "zip_bytes": 391062128,
+    "source_bytes": 390961295,
+    "release_bytes": 771037233,
+    "files": 108,
+    "episodes": [
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347
+    ]
+  },
+  "episodes": [
+    {
+      "number": 328,
+      "title": "USA: How Engineers Joined the Gateway Arch in Midair",
+      "description": "A factual construction story using credited archival and genuine project imagery with clearly labeled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12911084,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-328-Captions.srt",
+          "role": "captions",
+          "size": 2767,
+          "sha256": "c1462689ba41701c01c9ea5c10012590908cf7b11a360ff4a92df6f1dc706fec",
+          "episode": 328,
+          "zip_path": "328/Engineering-Mysteries-328-Captions.srt",
+          "url": "media/328/Engineering-Mysteries-328-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-328-Credits.txt",
+          "role": "credits",
+          "size": 3132,
+          "sha256": "d4883c42c439ecbb9e525fe9cd6d8b4ea040a102710de7150e8634b7f8d3cd08",
+          "episode": 328,
+          "zip_path": "328/Engineering-Mysteries-328-Credits.txt",
+          "url": "media/328/Engineering-Mysteries-328-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-328-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 344371,
+          "sha256": "ec0a3401687dcfb7a430be6d4398b0e4bee04604a02cf46b4b0e2f39a67a66b8",
+          "episode": 328,
+          "zip_path": "328/Engineering-Mysteries-328-Thumbnail.jpg",
+          "url": "media/328/Engineering-Mysteries-328-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-328-USA-Gateway-Arch-Crown-Closure.mp4",
+          "role": "video",
+          "size": 12557864,
+          "sha256": "af6930654a644e4a9730e5f4cc900fcb9d14563473daf47a42ae77961bac969a",
+          "episode": 328,
+          "zip_path": "328/Engineering-Mysteries-328-USA-Gateway-Arch-Crown-Closure.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-328-USA-Gateway-Arch-Crown-Closure.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-328-YouTube.txt",
+          "role": "youtube",
+          "size": 2950,
+          "sha256": "fdbd395ea2d514347f8c001ce28cce3e154ea9a124efe9552341b08fed7dac59",
+          "episode": 328,
+          "zip_path": "328/Engineering-Mysteries-328-YouTube.txt",
+          "url": "media/328/Engineering-Mysteries-328-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-328-USA-Gateway-Arch-Crown-Closure.mp4",
+      "sha256": "af6930654a644e4a9730e5f4cc900fcb9d14563473daf47a42ae77961bac969a",
+      "bytes": 12557864,
+      "thumbnail": "media/328/Engineering-Mysteries-328-Thumbnail.jpg"
+    },
+    {
+      "number": 329,
+      "title": "Singapore: How the Marina Bay Sands SkyPark Was Lifted Above Three Towers",
+      "description": "A factual engineering story about How the Marina Bay Sands SkyPark Was Lifted Above Three Towers, with genuine credited imagery and labeled original conceptual illustrations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17795506,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-329-Captions.srt",
+          "role": "captions",
+          "size": 2905,
+          "sha256": "fa78fafd7553b1a2b3e8ce8badfb577c4335baff6dcb4262eb49fc53401239a5",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-Captions.srt",
+          "url": "media/329/Engineering-Mysteries-329-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-329-Credits.txt",
+          "role": "credits",
+          "size": 1861,
+          "sha256": "1fd724f0290c6cd539b420af86e23037985787adcd07ba8d170e87b4aa609d46",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-Credits.txt",
+          "url": "media/329/Engineering-Mysteries-329-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-329-Narration.txt",
+          "role": "narration",
+          "size": 1738,
+          "sha256": "9723e3607fa883018566ffbc8d51d83b338aad173a76b7cd5a57fab35c78b9c5",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-Narration.txt",
+          "url": "media/329/Engineering-Mysteries-329-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-329-Singapore-Marina-Bay-Sands-SkyPark.mp4",
+          "role": "video",
+          "size": 17277607,
+          "sha256": "99cd5400cf5f71a7a1b647d7eca3a21c2cfc5f9b20397aaf980513f76b15f52a",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-Singapore-Marina-Bay-Sands-SkyPark.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-329-Singapore-Marina-Bay-Sands-SkyPark.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-329-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 509706,
+          "sha256": "16ef55fbb8a3ef037f1c72a8a1efb4ff41eff23b8b43f2af001813fc22f04afe",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-Thumbnail.jpg",
+          "url": "media/329/Engineering-Mysteries-329-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-329-YouTube.txt",
+          "role": "youtube",
+          "size": 1689,
+          "sha256": "614465b48d3bdb4ebb6c9e52d3565a01f7851e4590f446c5e8183949586b3d23",
+          "episode": 329,
+          "zip_path": "329/Engineering-Mysteries-329-YouTube.txt",
+          "url": "media/329/Engineering-Mysteries-329-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-329-Singapore-Marina-Bay-Sands-SkyPark.mp4",
+      "sha256": "99cd5400cf5f71a7a1b647d7eca3a21c2cfc5f9b20397aaf980513f76b15f52a",
+      "bytes": 17277607,
+      "thumbnail": "media/329/Engineering-Mysteries-329-Thumbnail.jpg"
+    },
+    {
+      "number": 330,
+      "title": "Malaysia: Why the Petronas Skybridge Lets the Towers Move",
+      "description": "A factual engineering story about Why the Petronas Skybridge Lets the Towers Move, with genuine credited imagery and labeled original conceptual illustrations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17577868,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-330-Captions.srt",
+          "role": "captions",
+          "size": 2876,
+          "sha256": "72d6e436e64c00eca23184f58c6971373f710f8370304ac22a5f9a34db2d824c",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-Captions.srt",
+          "url": "media/330/Engineering-Mysteries-330-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-330-Credits.txt",
+          "role": "credits",
+          "size": 2031,
+          "sha256": "1b11947551353abefed6a9108bc1ffa15effa2d185e079a7d08d75bb263e9bb7",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-Credits.txt",
+          "url": "media/330/Engineering-Mysteries-330-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-330-Malaysia-Petronas-Skybridge.mp4",
+          "role": "video",
+          "size": 17087889,
+          "sha256": "d6e797d3c338381811e21c3f111cf5c733d1153b96f20ecbf506e5b1f6052448",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-Malaysia-Petronas-Skybridge.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-330-Malaysia-Petronas-Skybridge.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-330-Narration.txt",
+          "role": "narration",
+          "size": 1709,
+          "sha256": "9fc0d64eeee25d28deaddad5a47ceb40df63be0ba4cfe947cfdfa0ac53fb9144",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-Narration.txt",
+          "url": "media/330/Engineering-Mysteries-330-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-330-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 481519,
+          "sha256": "2ea25ae27f849183047c5d10469eeb4429099f107beabc0baa4db20e38d749f3",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-Thumbnail.jpg",
+          "url": "media/330/Engineering-Mysteries-330-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-330-YouTube.txt",
+          "role": "youtube",
+          "size": 1844,
+          "sha256": "77070f2dc89171d5881598dc5fe8cdbfe0b5c311bcdcbf5cbaff5d2797056368",
+          "episode": 330,
+          "zip_path": "330/Engineering-Mysteries-330-YouTube.txt",
+          "url": "media/330/Engineering-Mysteries-330-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-330-Malaysia-Petronas-Skybridge.mp4",
+      "sha256": "d6e797d3c338381811e21c3f111cf5c733d1153b96f20ecbf506e5b1f6052448",
+      "bytes": 17087889,
+      "thumbnail": "media/330/Engineering-Mysteries-330-Thumbnail.jpg"
+    },
+    {
+      "number": 331,
+      "title": "Scotland: How the Forth Railway Bridge Was Built Out Over Water",
+      "description": "A factual engineering story about How the Forth Railway Bridge Was Built Out Over Water, with genuine credited imagery and labeled original conceptual illustrations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20862098,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-331-Captions.srt",
+          "role": "captions",
+          "size": 3018,
+          "sha256": "f62bb8d37f8d9b68146309616cc1ace94686720ffc8f20e6df952229e6fb4c79",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-Captions.srt",
+          "url": "media/331/Engineering-Mysteries-331-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-331-Credits.txt",
+          "role": "credits",
+          "size": 3940,
+          "sha256": "4dcada6b2c81a18da5d6ab6f79b5e45222c06c1dc7cabfa8b37a2d852f4b3b95",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-Credits.txt",
+          "url": "media/331/Engineering-Mysteries-331-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-331-Narration.txt",
+          "role": "narration",
+          "size": 1817,
+          "sha256": "e45786b703cd7173d7980d09aa78278285c0d59021c5974c8c28922deb65596a",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-Narration.txt",
+          "url": "media/331/Engineering-Mysteries-331-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-331-Scotland-Forth-Bridge-Cantilevers.mp4",
+          "role": "video",
+          "size": 20437629,
+          "sha256": "6703487259aac16f8819dde564bd25892195d36435df8bd6958ed4f97dfb20a6",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-Scotland-Forth-Bridge-Cantilevers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-331-Scotland-Forth-Bridge-Cantilevers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-331-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 411935,
+          "sha256": "0fd6fc3d767dc180c7096d929ccaf64db6b8826ac85c0360e59bba5ced46a36f",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-Thumbnail.jpg",
+          "url": "media/331/Engineering-Mysteries-331-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-331-YouTube.txt",
+          "role": "youtube",
+          "size": 3759,
+          "sha256": "a0d91460ff00fa415697201b1fa39336e1511db05711b6a0983a2f6930673f4a",
+          "episode": 331,
+          "zip_path": "331/Engineering-Mysteries-331-YouTube.txt",
+          "url": "media/331/Engineering-Mysteries-331-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-331-Scotland-Forth-Bridge-Cantilevers.mp4",
+      "sha256": "6703487259aac16f8819dde564bd25892195d36435df8bd6958ed4f97dfb20a6",
+      "bytes": 20437629,
+      "thumbnail": "media/331/Engineering-Mysteries-331-Thumbnail.jpg"
+    },
+    {
+      "number": 332,
+      "title": "Spain: Why Gaudí's Sagrada Família Columns Look Like Trees",
+      "description": "A factual engineering story about Why Gaudí's Sagrada Família Columns Look Like Trees, with genuine credited imagery and labeled original conceptual illustrations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21847388,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-332-Captions.srt",
+          "role": "captions",
+          "size": 2831,
+          "sha256": "5211323e51af9b8db16563d40464722c862b17b9920107dbb20b3e741748a5f7",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-Captions.srt",
+          "url": "media/332/Engineering-Mysteries-332-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-332-Credits.txt",
+          "role": "credits",
+          "size": 2041,
+          "sha256": "2e0097abe7b1c28a3fe6a7bde69c60d82ab870a346297abc720047d7ca77b3f8",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-Credits.txt",
+          "url": "media/332/Engineering-Mysteries-332-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-332-Narration.txt",
+          "role": "narration",
+          "size": 1698,
+          "sha256": "9820f61f5ed2442e31f52cc5ce2326cc22edd2b68f1cc138604a594836a50670",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-Narration.txt",
+          "url": "media/332/Engineering-Mysteries-332-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-332-Spain-Sagrada-Familia-Branching-Columns.mp4",
+          "role": "video",
+          "size": 21234479,
+          "sha256": "c58921ad13a33fcfb525d7c1acd27f878f6181d0e2beadc2d9aa9f55db369598",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-Spain-Sagrada-Familia-Branching-Columns.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-332-Spain-Sagrada-Familia-Branching-Columns.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-332-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 604479,
+          "sha256": "535e06af13de50f08150dd192bd1b91c3d45883ad5a84995afa377a8ade453f5",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-Thumbnail.jpg",
+          "url": "media/332/Engineering-Mysteries-332-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-332-YouTube.txt",
+          "role": "youtube",
+          "size": 1860,
+          "sha256": "05e6c6dbaada3ea6fe834dd1d0f4f4cd58dd5fa29dc717ba194cc15d404f93ac",
+          "episode": 332,
+          "zip_path": "332/Engineering-Mysteries-332-YouTube.txt",
+          "url": "media/332/Engineering-Mysteries-332-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-332-Spain-Sagrada-Familia-Branching-Columns.mp4",
+      "sha256": "c58921ad13a33fcfb525d7c1acd27f878f6181d0e2beadc2d9aa9f55db369598",
+      "bytes": 21234479,
+      "thumbnail": "media/332/Engineering-Mysteries-332-Thumbnail.jpg"
+    },
+    {
+      "number": 333,
+      "title": "Japan: Why Engineers Keep Raising This Sinking Airport",
+      "description": "A factual engineering story using credited authentic imagery and clearly labelled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14526991,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-333-Captions.srt",
+          "role": "captions",
+          "size": 3031,
+          "sha256": "473d4cd6fe13a83f005b2067b41b4bdc2ab27f48a52e2199a4fd87d87329a3f6",
+          "episode": 333,
+          "zip_path": "333/Engineering-Mysteries-333-Captions.srt",
+          "url": "media/333/Engineering-Mysteries-333-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-333-Credits.txt",
+          "role": "credits",
+          "size": 3371,
+          "sha256": "3cf5a0d11d418fab86e65ab2af3045d9dd1e017ab979007d6f7bc904f2732366",
+          "episode": 333,
+          "zip_path": "333/Engineering-Mysteries-333-Credits.txt",
+          "url": "media/333/Engineering-Mysteries-333-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-333-Japan-Kansai-Airport-Sinking-Island.mp4",
+          "role": "video",
+          "size": 14152604,
+          "sha256": "e5c1f2ec3ef17a956074c255b1d706bd136819c55d81ef43f14aa45902a44d47",
+          "episode": 333,
+          "zip_path": "333/Engineering-Mysteries-333-Japan-Kansai-Airport-Sinking-Island.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-333-Japan-Kansai-Airport-Sinking-Island.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-333-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 364816,
+          "sha256": "9246b314be0c845888a9f8d1d52c2721a55aa07d3ab107fdec23595e701cc48d",
+          "episode": 333,
+          "zip_path": "333/Engineering-Mysteries-333-Thumbnail.jpg",
+          "url": "media/333/Engineering-Mysteries-333-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-333-YouTube.txt",
+          "role": "youtube",
+          "size": 3169,
+          "sha256": "18bb9fa8d922fa79fed1bb25f67f5c08735e093830a504c2f2110d6c54d45ffa",
+          "episode": 333,
+          "zip_path": "333/Engineering-Mysteries-333-YouTube.txt",
+          "url": "media/333/Engineering-Mysteries-333-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-333-Japan-Kansai-Airport-Sinking-Island.mp4",
+      "sha256": "e5c1f2ec3ef17a956074c255b1d706bd136819c55d81ef43f14aa45902a44d47",
+      "bytes": 14152604,
+      "thumbnail": "media/333/Engineering-Mysteries-333-Thumbnail.jpg"
+    },
+    {
+      "number": 334,
+      "title": "UAE: How Dubai Built a Palm Tree Out of the Sea",
+      "description": "A factual engineering story using credited authentic imagery and clearly labelled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24492026,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-334-Captions.srt",
+          "role": "captions",
+          "size": 3030,
+          "sha256": "e614c92cfd3cf9b3a8f58868e452fff0da7e9e91b75e9694c314a0de83092d71",
+          "episode": 334,
+          "zip_path": "334/Engineering-Mysteries-334-Captions.srt",
+          "url": "media/334/Engineering-Mysteries-334-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-334-Credits.txt",
+          "role": "credits",
+          "size": 3523,
+          "sha256": "63fd083c2c108e0b46e895bb9d5fe06b843bcfb58fb9e657d551c9158a6c54c3",
+          "episode": 334,
+          "zip_path": "334/Engineering-Mysteries-334-Credits.txt",
+          "url": "media/334/Engineering-Mysteries-334-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-334-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 653966,
+          "sha256": "4ee69fa9baa5ec44f386a91b649025e0f3208b5769679531155010400b2d86df",
+          "episode": 334,
+          "zip_path": "334/Engineering-Mysteries-334-Thumbnail.jpg",
+          "url": "media/334/Engineering-Mysteries-334-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-334-UAE-Palm-Jumeirah-Reclaimed-Island.mp4",
+          "role": "video",
+          "size": 23828186,
+          "sha256": "95e1d86323f877f1e80ab037c8dcad0b4378f46c6f826376a8de7ae0ca5f6250",
+          "episode": 334,
+          "zip_path": "334/Engineering-Mysteries-334-UAE-Palm-Jumeirah-Reclaimed-Island.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-334-UAE-Palm-Jumeirah-Reclaimed-Island.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-334-YouTube.txt",
+          "role": "youtube",
+          "size": 3321,
+          "sha256": "dd29116f005b0bb82ee9e9601d22f786000ccefd982b9ebb633e24edf3fa95c0",
+          "episode": 334,
+          "zip_path": "334/Engineering-Mysteries-334-YouTube.txt",
+          "url": "media/334/Engineering-Mysteries-334-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-334-UAE-Palm-Jumeirah-Reclaimed-Island.mp4",
+      "sha256": "95e1d86323f877f1e80ab037c8dcad0b4378f46c6f826376a8de7ae0ca5f6250",
+      "bytes": 23828186,
+      "thumbnail": "media/334/Engineering-Mysteries-334-Thumbnail.jpg"
+    },
+    {
+      "number": 335,
+      "title": "Japan: The Hidden Pillar That Helps Tokyo Skytree Resist Earthquakes",
+      "description": "A factual engineering story using credited authentic imagery and clearly labelled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 16697801,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-335-Captions.srt",
+          "role": "captions",
+          "size": 2811,
+          "sha256": "d4d26d79fc64894ccc9717bca917c3d40fc8187a021dd9d6a384dacab2c63c3f",
+          "episode": 335,
+          "zip_path": "335/Engineering-Mysteries-335-Captions.srt",
+          "url": "media/335/Engineering-Mysteries-335-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-335-Credits.txt",
+          "role": "credits",
+          "size": 3907,
+          "sha256": "e2e3cd0e3f821cc9a344679e798e94da50776a5b319f5f4dc9e28da2ba1c9d00",
+          "episode": 335,
+          "zip_path": "335/Engineering-Mysteries-335-Credits.txt",
+          "url": "media/335/Engineering-Mysteries-335-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-335-Japan-Tokyo-Skytree-Central-Core.mp4",
+          "role": "video",
+          "size": 16312294,
+          "sha256": "2854baa113d107070849bea88e6e00ee27331c53a404b8d38f283661e71445f9",
+          "episode": 335,
+          "zip_path": "335/Engineering-Mysteries-335-Japan-Tokyo-Skytree-Central-Core.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-335-Japan-Tokyo-Skytree-Central-Core.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-335-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 375084,
+          "sha256": "6ca5ff448f4fe9bf1de5cd102c6b1a99ce1ed8d6d34da7a6a0fa65a5bca2cb4e",
+          "episode": 335,
+          "zip_path": "335/Engineering-Mysteries-335-Thumbnail.jpg",
+          "url": "media/335/Engineering-Mysteries-335-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-335-YouTube.txt",
+          "role": "youtube",
+          "size": 3705,
+          "sha256": "578d832d80ce88b1a572d041770849a798ae48a0b3cdf61e106b38952b7c11ec",
+          "episode": 335,
+          "zip_path": "335/Engineering-Mysteries-335-YouTube.txt",
+          "url": "media/335/Engineering-Mysteries-335-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-335-Japan-Tokyo-Skytree-Central-Core.mp4",
+      "sha256": "2854baa113d107070849bea88e6e00ee27331c53a404b8d38f283661e71445f9",
+      "bytes": 16312294,
+      "thumbnail": "media/335/Engineering-Mysteries-335-Thumbnail.jpg"
+    },
+    {
+      "number": 336,
+      "title": "Singapore: How Two Giant Glass Gardens Stay Cool in the Tropics",
+      "description": "A factual engineering story using credited authentic imagery and clearly labelled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23096772,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-336-Captions.srt",
+          "role": "captions",
+          "size": 2952,
+          "sha256": "d963fed26a1eff75fcb0e1ed9c2e45adf08818ed90f43e90d42bd39d3b818444",
+          "episode": 336,
+          "zip_path": "336/Engineering-Mysteries-336-Captions.srt",
+          "url": "media/336/Engineering-Mysteries-336-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-336-Credits.txt",
+          "role": "credits",
+          "size": 3489,
+          "sha256": "6bbc606a7a85f97e60e734ad6a127c93155396388e8b75e39e928b159b06827a",
+          "episode": 336,
+          "zip_path": "336/Engineering-Mysteries-336-Credits.txt",
+          "url": "media/336/Engineering-Mysteries-336-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-336-Singapore-Gardens-By-The-Bay-Cooled-Glasshouses.mp4",
+          "role": "video",
+          "size": 22274968,
+          "sha256": "a3821bcbc1823049591b2f0de9766ca5bcd9c482861bfb34c710b5d765b34ba5",
+          "episode": 336,
+          "zip_path": "336/Engineering-Mysteries-336-Singapore-Gardens-By-The-Bay-Cooled-Glasshouses.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-336-Singapore-Gardens-By-The-Bay-Cooled-Glasshouses.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-336-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 812076,
+          "sha256": "f91c5c2b0ea2026d459001ac9ae71af00d6b29e1e747927b72990dcb989fa87c",
+          "episode": 336,
+          "zip_path": "336/Engineering-Mysteries-336-Thumbnail.jpg",
+          "url": "media/336/Engineering-Mysteries-336-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-336-YouTube.txt",
+          "role": "youtube",
+          "size": 3287,
+          "sha256": "d5b0c949767687398597dca03b65f7169ad6873fde03761d2ab392196e2b36d1",
+          "episode": 336,
+          "zip_path": "336/Engineering-Mysteries-336-YouTube.txt",
+          "url": "media/336/Engineering-Mysteries-336-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-336-Singapore-Gardens-By-The-Bay-Cooled-Glasshouses.mp4",
+      "sha256": "a3821bcbc1823049591b2f0de9766ca5bcd9c482861bfb34c710b5d765b34ba5",
+      "bytes": 22274968,
+      "thumbnail": "media/336/Engineering-Mysteries-336-Thumbnail.jpg"
+    },
+    {
+      "number": 337,
+      "title": "The Danish Power Plant You Can Ski Down",
+      "description": "Real Copenhagen CopenHill architecture and roof photographs, with original conceptual explanations of the shape, energy recovery, and recreational surfaces.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20297358,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-337-Captions.srt",
+          "role": "captions",
+          "size": 3002,
+          "sha256": "18b77204005f721d87c113424fb6f140df7c15fdcd9d84aabf8c37734c86845d",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-Captions.srt",
+          "url": "media/337/Engineering-Mysteries-337-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-337-Credits.txt",
+          "role": "credits",
+          "size": 1567,
+          "sha256": "fd96fc7bea3210f6d3873a4176de255ea985b40731ecb17948e03112af3d6b19",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-Credits.txt",
+          "url": "media/337/Engineering-Mysteries-337-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-337-Narration.txt",
+          "role": "narration",
+          "size": 1733,
+          "sha256": "6a14efaaeef67f1392dfab2a6fffb5d90ad4b9a89ecab2fe173505baff6fda0e",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-Narration.txt",
+          "url": "media/337/Engineering-Mysteries-337-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-337-The-Power-Plant-You-Can-Ski-Down.mp4",
+          "role": "video",
+          "size": 19248341,
+          "sha256": "dbf184e47a1b56db5ce0caf9306b108d2f2d45c6163830bc0b4df653c2e47544",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-The-Power-Plant-You-Can-Ski-Down.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-337-The-Power-Plant-You-Can-Ski-Down.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-337-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 1041225,
+          "sha256": "c0c609f7986e3db992fc404d39e70133e5536d63585a82cb8191e5c75a237b15",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-Thumbnail.jpg",
+          "url": "media/337/Engineering-Mysteries-337-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-337-YouTube.txt",
+          "role": "youtube",
+          "size": 1490,
+          "sha256": "6ff89e0c6a52b72819a92ae5a76525f05b9095aebe0d807e62d16ae7811e8fa6",
+          "episode": 337,
+          "zip_path": "337/Engineering-Mysteries-337-YouTube.txt",
+          "url": "media/337/Engineering-Mysteries-337-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-337-The-Power-Plant-You-Can-Ski-Down.mp4",
+      "sha256": "dbf184e47a1b56db5ce0caf9306b108d2f2d45c6163830bc0b4df653c2e47544",
+      "bytes": 19248341,
+      "thumbnail": "media/337/Engineering-Mysteries-337-Thumbnail.jpg"
+    },
+    {
+      "number": 338,
+      "title": "The Seed Vault Inside an Arctic Mountain",
+      "description": "Real photographs of the Svalbard Global Seed Vault, its storage containers, example crop and regional landscape, and conceptual thermal and biodiversity-backup explanations. No access plans or operational security details.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19359010,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-338-Captions.srt",
+          "role": "captions",
+          "size": 2872,
+          "sha256": "34a1f487aa6b83f66881f5581eba81a9b977452177bdb1a4483521bc23d80c47",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-Captions.srt",
+          "url": "media/338/Engineering-Mysteries-338-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-338-Credits.txt",
+          "role": "credits",
+          "size": 1660,
+          "sha256": "8a3664fad43b644e2392d3e4901d29be49000223975f2cbf22995bae564c96ff",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-Credits.txt",
+          "url": "media/338/Engineering-Mysteries-338-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-338-Narration.txt",
+          "role": "narration",
+          "size": 1671,
+          "sha256": "f72681fd02858d576d9c4560357a65f505f089f61615541023d4f17afd049cf9",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-Narration.txt",
+          "url": "media/338/Engineering-Mysteries-338-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-338-The-Seed-Vault-Inside-An-Arctic-Mountain.mp4",
+          "role": "video",
+          "size": 18543115,
+          "sha256": "5a675eb16d9a1f11da9853c3efa224dd7b41f4a536445eb820e69c14d82d76bf",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-The-Seed-Vault-Inside-An-Arctic-Mountain.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-338-The-Seed-Vault-Inside-An-Arctic-Mountain.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-338-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 808043,
+          "sha256": "e61fc9d2081b613951868760a08562acfcbf2802afc2cb577e7ae92a1026b601",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-Thumbnail.jpg",
+          "url": "media/338/Engineering-Mysteries-338-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-338-YouTube.txt",
+          "role": "youtube",
+          "size": 1649,
+          "sha256": "b2c0b2929a92b5fd31ee00b440214d7c404aa95e51e56eb4c9a5e0d3e253f66d",
+          "episode": 338,
+          "zip_path": "338/Engineering-Mysteries-338-YouTube.txt",
+          "url": "media/338/Engineering-Mysteries-338-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-338-The-Seed-Vault-Inside-An-Arctic-Mountain.mp4",
+      "sha256": "5a675eb16d9a1f11da9853c3efa224dd7b41f4a536445eb820e69c14d82d76bf",
+      "bytes": 18543115,
+      "thumbnail": "media/338/Engineering-Mysteries-338-Thumbnail.jpg"
+    },
+    {
+      "number": 339,
+      "title": "The Rotterdam Market With Apartments Overhead",
+      "description": "Real exterior and historic construction photographs of Rotterdam Markthal. Conceptual arch, apartment and glass cable net explanations; no copyrighted interior mural focused.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19567963,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-339-Captions.srt",
+          "role": "captions",
+          "size": 2819,
+          "sha256": "84412d48788a602d884294fbae2fa72ef6efeca7d336204173f3192143433744",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-Captions.srt",
+          "url": "media/339/Engineering-Mysteries-339-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-339-Credits.txt",
+          "role": "credits",
+          "size": 2179,
+          "sha256": "0cb78c14599da70156c10dda1d3b992f4c2b4a9b129fd54d09d6588503b0df7e",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-Credits.txt",
+          "url": "media/339/Engineering-Mysteries-339-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-339-Narration.txt",
+          "role": "narration",
+          "size": 1652,
+          "sha256": "45599ed48f34548e0babc4c1f270e5e6f375a89fccd82bdbc61f3b0f775944d7",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-Narration.txt",
+          "url": "media/339/Engineering-Mysteries-339-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-339-The-Market-Hall-With-Homes-Overhead.mp4",
+          "role": "video",
+          "size": 18748260,
+          "sha256": "6ce4c9ef0dbd2cec82a10a1c0408140bd7e87d111ac6782f11c5beb442e03099",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-The-Market-Hall-With-Homes-Overhead.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-339-The-Market-Hall-With-Homes-Overhead.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-339-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 810933,
+          "sha256": "988c547c044d5d2e4c500f6708bcc7ead7f1059c0587b0664bedb2c487a680c2",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-Thumbnail.jpg",
+          "url": "media/339/Engineering-Mysteries-339-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-339-YouTube.txt",
+          "role": "youtube",
+          "size": 2120,
+          "sha256": "56098449d4d27cde7ecdb1fa114fa0d5a5c7ff19c949fe9e36079685726f0704",
+          "episode": 339,
+          "zip_path": "339/Engineering-Mysteries-339-YouTube.txt",
+          "url": "media/339/Engineering-Mysteries-339-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-339-The-Market-Hall-With-Homes-Overhead.mp4",
+      "sha256": "6ce4c9ef0dbd2cec82a10a1c0408140bd7e87d111ac6782f11c5beb442e03099",
+      "bytes": 18748260,
+      "thumbnail": "media/339/Engineering-Mysteries-339-Thumbnail.jpg"
+    },
+    {
+      "number": 340,
+      "title": "The Eden Project Domes Made of Air-Filled Cushions",
+      "description": "Actual Eden Project photographs, with original geodesic and ETFE cushion explanations based on official project information.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17266554,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-340-Captions.srt",
+          "role": "captions",
+          "size": 2801,
+          "sha256": "598018d99c7ba6353af03c0c97a6ce9554cc9524a8d71f5681a7d9efd2216aa7",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-Captions.srt",
+          "url": "media/340/Engineering-Mysteries-340-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-340-Credits.txt",
+          "role": "credits",
+          "size": 1859,
+          "sha256": "b6bb5db5382988bed16a3886c6d69e06ebcb296f58cb8862a967b3f04c625359",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-Credits.txt",
+          "url": "media/340/Engineering-Mysteries-340-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-340-Eden-Project-Domes-Made-of-Air-Filled-Cushions.mp4",
+          "role": "video",
+          "size": 16464112,
+          "sha256": "850bec9142dddf95804968774736761dc0cbc92d3cee0004b680a963312aec03",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-Eden-Project-Domes-Made-of-Air-Filled-Cushions.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-340-Eden-Project-Domes-Made-of-Air-Filled-Cushions.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-340-Narration.txt",
+          "role": "narration",
+          "size": 1634,
+          "sha256": "3accc80e0ca67efc915e918dcd908b1354b4cc3ff13fff9c6a94fce7fa0e9c87",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-Narration.txt",
+          "url": "media/340/Engineering-Mysteries-340-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-340-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 794398,
+          "sha256": "de953faa2cff162cc70d97f5837b381bc2b661e59a35e14c231438a436876f6f",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-Thumbnail.jpg",
+          "url": "media/340/Engineering-Mysteries-340-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-340-YouTube.txt",
+          "role": "youtube",
+          "size": 1750,
+          "sha256": "17578398860d6a174ebc902f623ff6cf305ef14395c267273d9481017f33da6a",
+          "episode": 340,
+          "zip_path": "340/Engineering-Mysteries-340-YouTube.txt",
+          "url": "media/340/Engineering-Mysteries-340-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-340-Eden-Project-Domes-Made-of-Air-Filled-Cushions.mp4",
+      "sha256": "850bec9142dddf95804968774736761dc0cbc92d3cee0004b680a963312aec03",
+      "bytes": 16464112,
+      "thumbnail": "media/340/Engineering-Mysteries-340-Thumbnail.jpg"
+    },
+    {
+      "number": 341,
+      "title": "Germany: Why Berlin’s Reichstag Dome Is Made of Glass",
+      "description": "Berlin’s modern Reichstag dome combines steel-and-glass construction with visitor circulation, reflected daylight and environmental control. Actual public exterior photographs and archival imagery accompany original labelled explanatory diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9261410,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Captions.srt",
+          "role": "captions",
+          "size": 3369,
+          "sha256": "fdb25c2eda78650420a39fa8596c7f975435c2dfbb0cb57415e5a340f59f425f",
+          "episode": 341,
+          "zip_path": "341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Captions.srt",
+          "url": "media/341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Credits.txt",
+          "role": "credits",
+          "size": 1375,
+          "sha256": "9723f8bc782234803baea5fb34e2185d93d2936cc73184fe608dc6dda42f054c",
+          "episode": 341,
+          "zip_path": "341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Credits.txt",
+          "url": "media/341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 396876,
+          "sha256": "73e9bfd60a93d72564094ac34f960a162ca92afd306f85d1c88f1393717d2999",
+          "episode": 341,
+          "zip_path": "341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Thumbnail.jpg",
+          "url": "media/341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-YouTube.txt",
+          "role": "youtube",
+          "size": 1749,
+          "sha256": "baf0f50793fd44ea71317ab95e192fc2f17babb99effcfe01780b7a130754c5d",
+          "episode": 341,
+          "zip_path": "341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-YouTube.txt",
+          "url": "media/341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass.mp4",
+          "role": "video",
+          "size": 8858041,
+          "sha256": "a06839d5bf212c249023b2e6c36d68832f8b6032e4f182b735cd9008f6559d02",
+          "episode": 341,
+          "zip_path": "341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass.mp4",
+      "sha256": "a06839d5bf212c249023b2e6c36d68832f8b6032e4f182b735cd9008f6559d02",
+      "bytes": 8858041,
+      "thumbnail": "media/341/Engineering-Mysteries-341-Germany-Why-Berlins-Reichstag-Dome-Is-Made-of-Glass-Thumbnail.jpg"
+    },
+    {
+      "number": 342,
+      "title": "United Kingdom: How the Crystal Palace Was Built from Repeating Parts",
+      "description": "Discover the repeating structural grid, iron columns, glazing and prefabrication of the Crystal Palace. Contemporary engravings, an archival plan and the later Sydenham plan accompany original labelled explanatory diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11513088,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Captions.srt",
+          "role": "captions",
+          "size": 3430,
+          "sha256": "23b3cb02febd014968caa6a9e0be4737bd7bd76716937f8662542b7e627d2bf5",
+          "episode": 342,
+          "zip_path": "342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Captions.srt",
+          "url": "media/342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Credits.txt",
+          "role": "credits",
+          "size": 2158,
+          "sha256": "278c3acc20a3a6f1c2fff8d9d39c01be765879a9f05e60ce7a7babdfac854a6b",
+          "episode": 342,
+          "zip_path": "342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Credits.txt",
+          "url": "media/342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 390173,
+          "sha256": "45fa62e973cbae2fe0c5ab95cec8d388f309356bc7be7c2362a74327653b0cc7",
+          "episode": 342,
+          "zip_path": "342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Thumbnail.jpg",
+          "url": "media/342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-YouTube.txt",
+          "role": "youtube",
+          "size": 2521,
+          "sha256": "05983a184602c852564572e56fa4fbb37ac261dc08315c7cd3794532ee5f8571",
+          "episode": 342,
+          "zip_path": "342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-YouTube.txt",
+          "url": "media/342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts.mp4",
+          "role": "video",
+          "size": 11114806,
+          "sha256": "19a0095a017a019f3ae8c551ecf7f02bdc6cd603e57864c7c2a9bd2d51b56f55",
+          "episode": 342,
+          "zip_path": "342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts.mp4",
+      "sha256": "19a0095a017a019f3ae8c551ecf7f02bdc6cd603e57864c7c2a9bd2d51b56f55",
+      "bytes": 11114806,
+      "thumbnail": "media/342/Engineering-Mysteries-342-UK-How-the-Crystal-Palace-Was-Built-from-Repeating-Parts-Thumbnail.jpg"
+    },
+    {
+      "number": 343,
+      "title": "Australia: How Sydney Opera House Shells Were Made from One Sphere",
+      "description": "Sydney Opera House’s spherical solution allows different roof sections to share geometry. Actual photographs from construction and the finished structure accompany original labelled explanatory diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9827711,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Captions.srt",
+          "role": "captions",
+          "size": 3486,
+          "sha256": "962d827f554eed718b99c8c61e78573f4c8552e07a2ad31269c7bb1f9f12d17d",
+          "episode": 343,
+          "zip_path": "343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Captions.srt",
+          "url": "media/343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Credits.txt",
+          "role": "credits",
+          "size": 1863,
+          "sha256": "5acfc298aab1a77a5205d9211a73d274caa0d981f71f9621fdb78e0f2708a2db",
+          "episode": 343,
+          "zip_path": "343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Credits.txt",
+          "url": "media/343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 348871,
+          "sha256": "998d08972e92109b67ccc9805378ee49619fb47b0947a376a8caee101b950dc0",
+          "episode": 343,
+          "zip_path": "343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Thumbnail.jpg",
+          "url": "media/343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-YouTube.txt",
+          "role": "youtube",
+          "size": 2205,
+          "sha256": "76da49051f305e83bb09d04830083280b38a358311ce895a5e48b02b5e001321",
+          "episode": 343,
+          "zip_path": "343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-YouTube.txt",
+          "url": "media/343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere.mp4",
+          "role": "video",
+          "size": 9471286,
+          "sha256": "99d0db402313fc9987696fdbec51c8c63b19ee52f1f127f6bc81a5c19b55df57",
+          "episode": 343,
+          "zip_path": "343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere.mp4",
+      "sha256": "99d0db402313fc9987696fdbec51c8c63b19ee52f1f127f6bc81a5c19b55df57",
+      "bytes": 9471286,
+      "thumbnail": "media/343/Engineering-Mysteries-343-Australia-How-Sydney-Opera-House-Shells-Were-Made-from-One-Sphere-Thumbnail.jpg"
+    },
+    {
+      "number": 344,
+      "title": "United States: How Seattle Built the Space Needle in About 400 Days",
+      "description": "Seattle’s Space Needle illustrates how a tight exhibition deadline, massive concrete foundation and coordinated steel assembly created a durable landmark. Actual 1961 construction photographs and historic fair imagery accompany labelled original explanatory diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10290347,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Captions.srt",
+          "role": "captions",
+          "size": 3446,
+          "sha256": "83c9a81c1b51491a170b557843204e384468d95eb0092c3fe769bfe38122afc7",
+          "episode": 344,
+          "zip_path": "344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Captions.srt",
+          "url": "media/344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Credits.txt",
+          "role": "credits",
+          "size": 1649,
+          "sha256": "389ca0a817ca43cfae82394f8bec657ea2a62357b82752a506afdc8c20b9c279",
+          "episode": 344,
+          "zip_path": "344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Credits.txt",
+          "url": "media/344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 297886,
+          "sha256": "4f529eaf8ed6fdabb92d53cd21b06812bc9455b88636f336605be362d3e564f8",
+          "episode": 344,
+          "zip_path": "344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Thumbnail.jpg",
+          "url": "media/344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-YouTube.txt",
+          "role": "youtube",
+          "size": 2056,
+          "sha256": "b6965504dd945b134c358289514684e349fe641b824812ec42608cbe87cd8664",
+          "episode": 344,
+          "zip_path": "344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-YouTube.txt",
+          "url": "media/344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days.mp4",
+          "role": "video",
+          "size": 9985310,
+          "sha256": "aac665ba46c49e99d81247f8dd4abf5dfdbb0c6cc6a5e09ccfe821551a8ced2d",
+          "episode": 344,
+          "zip_path": "344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days.mp4",
+      "sha256": "aac665ba46c49e99d81247f8dd4abf5dfdbb0c6cc6a5e09ccfe821551a8ced2d",
+      "bytes": 9985310,
+      "thumbnail": "media/344/Engineering-Mysteries-344-USA-How-Seattle-Built-the-Space-Needle-in-About-400-Days-Thumbnail.jpg"
+    },
+    {
+      "number": 345,
+      "title": "USA: How Did Engineers Build This Arch Across a Canyon?",
+      "description": "Authentic 2009 and 2010 Hoover Dam bypass construction photographs and staged original arch construction diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 45142261,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-345-Captions.srt",
+          "role": "captions",
+          "size": 2765,
+          "sha256": "6729e3e7866029b8469229c5f6066add4d06cd1051ce202b7821d59d5ec4f1f6",
+          "episode": 345,
+          "zip_path": "345/Engineering-Mysteries-345-Captions.srt",
+          "url": "media/345/Engineering-Mysteries-345-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-345-Credits.txt",
+          "role": "credits",
+          "size": 1375,
+          "sha256": "ecef5f7deb479d376ee42107ed86d5958a0d51a1682d9c0ab4e78b10d52a6aaa",
+          "episode": 345,
+          "zip_path": "345/Engineering-Mysteries-345-Credits.txt",
+          "url": "media/345/Engineering-Mysteries-345-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-345-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 532541,
+          "sha256": "d60ac16d52746e51eb7727f29a01003dbb0c86bc50bcc06231a7a87585904543",
+          "episode": 345,
+          "zip_path": "345/Engineering-Mysteries-345-Thumbnail.jpg",
+          "url": "media/345/Engineering-Mysteries-345-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-345-USA-Hoover-Dam-Bypass-Arch-Construction.mp4",
+          "role": "video",
+          "size": 44603938,
+          "sha256": "b290d7545c4f5ecc7b8117b17e74fcb1f82275c810709e94f158098b465f83b7",
+          "episode": 345,
+          "zip_path": "345/Engineering-Mysteries-345-USA-Hoover-Dam-Bypass-Arch-Construction.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-345-USA-Hoover-Dam-Bypass-Arch-Construction.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-345-YouTube.txt",
+          "role": "youtube",
+          "size": 1642,
+          "sha256": "317a29ac16d690401ec71eecb0c235dfc7c236f593d974582e845c23984f5f78",
+          "episode": 345,
+          "zip_path": "345/Engineering-Mysteries-345-YouTube.txt",
+          "url": "media/345/Engineering-Mysteries-345-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-345-USA-Hoover-Dam-Bypass-Arch-Construction.mp4",
+      "sha256": "b290d7545c4f5ecc7b8117b17e74fcb1f82275c810709e94f158098b465f83b7",
+      "bytes": 44603938,
+      "thumbnail": "media/345/Engineering-Mysteries-345-Thumbnail.jpg"
+    },
+    {
+      "number": 346,
+      "title": "Brazil and Paraguay: Why Does Itaipu Have Giant Water Chutes?",
+      "description": "Authentic Itaipu spillway photos with original diagrams distinguishing spillway civil works from turbine power generation.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22232923,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-346-Brazil-Paraguay-Itaipu-Spillway-Engineering.mp4",
+          "role": "video",
+          "size": 21878190,
+          "sha256": "3635098948bd1d349d4d877d1ced0688d887531ce6b2c93033eb251ddd497849",
+          "episode": 346,
+          "zip_path": "346/Engineering-Mysteries-346-Brazil-Paraguay-Itaipu-Spillway-Engineering.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-346-Brazil-Paraguay-Itaipu-Spillway-Engineering.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-346-Captions.srt",
+          "role": "captions",
+          "size": 2830,
+          "sha256": "a45006a58f69a9c8139509eec74833265a5d633ed1e486b236390c3594e4a18c",
+          "episode": 346,
+          "zip_path": "346/Engineering-Mysteries-346-Captions.srt",
+          "url": "media/346/Engineering-Mysteries-346-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-346-Credits.txt",
+          "role": "credits",
+          "size": 1745,
+          "sha256": "80ff386f11bf919ec5868d9bdcdbacf81ebdff13c6c6707774f8e694d0fb218f",
+          "episode": 346,
+          "zip_path": "346/Engineering-Mysteries-346-Credits.txt",
+          "url": "media/346/Engineering-Mysteries-346-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-346-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 348132,
+          "sha256": "9c0893ba909c3505da1238872aa6f6ee360892b3f11ffe13b105df301a69f1b7",
+          "episode": 346,
+          "zip_path": "346/Engineering-Mysteries-346-Thumbnail.jpg",
+          "url": "media/346/Engineering-Mysteries-346-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-346-YouTube.txt",
+          "role": "youtube",
+          "size": 2026,
+          "sha256": "beff94faf924829208991c2fca4cc6b598655adeaf753f2c92053415b92a9562",
+          "episode": 346,
+          "zip_path": "346/Engineering-Mysteries-346-YouTube.txt",
+          "url": "media/346/Engineering-Mysteries-346-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-346-Brazil-Paraguay-Itaipu-Spillway-Engineering.mp4",
+      "sha256": "3635098948bd1d349d4d877d1ced0688d887531ce6b2c93033eb251ddd497849",
+      "bytes": 21878190,
+      "thumbnail": "media/346/Engineering-Mysteries-346-Thumbnail.jpg"
+    },
+    {
+      "number": 347,
+      "title": "Egypt: How Did Engineers Move an Ancient Temple?",
+      "description": "Authentic UNESCO 1960s archival relocation photos and clear original diagrams of block relocation and new artificial cliff.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 36395136,
+      "archive": "engineering-mysteries-archive-36",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-347-Captions.srt",
+          "role": "captions",
+          "size": 2823,
+          "sha256": "8c66e1fe11f3033af1d866c5052ea0be0980fdf41434a5980994f34b8b56606d",
+          "episode": 347,
+          "zip_path": "347/Engineering-Mysteries-347-Captions.srt",
+          "url": "media/347/Engineering-Mysteries-347-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-347-Credits.txt",
+          "role": "credits",
+          "size": 1512,
+          "sha256": "207f549467a54c7db856d392aff3d8e9047901223b6a140c477b53fe7a5d9485",
+          "episode": 347,
+          "zip_path": "347/Engineering-Mysteries-347-Credits.txt",
+          "url": "media/347/Engineering-Mysteries-347-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-347-Egypt-Abu-Simbel-Temple-Relocation.mp4",
+          "role": "video",
+          "size": 35896186,
+          "sha256": "5ddda5a2148338767e9b3b88cf129274e75f657de39ae147318dda87ca162089",
+          "episode": 347,
+          "zip_path": "347/Engineering-Mysteries-347-Egypt-Abu-Simbel-Temple-Relocation.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-347-Egypt-Abu-Simbel-Temple-Relocation.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-347-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 492834,
+          "sha256": "ba27190997560f6b17f514057f4d38755c0a9df8eb556d381a3d0332900e72a2",
+          "episode": 347,
+          "zip_path": "347/Engineering-Mysteries-347-Thumbnail.jpg",
+          "url": "media/347/Engineering-Mysteries-347-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-347-YouTube.txt",
+          "role": "youtube",
+          "size": 1781,
+          "sha256": "ac6f45380bf1257f0bfe5858adf75727b8bfd377683a13e56111abd4bb118a11",
+          "episode": 347,
+          "zip_path": "347/Engineering-Mysteries-347-YouTube.txt",
+          "url": "media/347/Engineering-Mysteries-347-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-36/releases/download/archive-v1/Engineering-Mysteries-347-Egypt-Abu-Simbel-Temple-Relocation.mp4",
+      "sha256": "5ddda5a2148338767e9b3b88cf129274e75f657de39ae147318dda87ca162089",
+      "bytes": 35896186,
+      "thumbnail": "media/347/Engineering-Mysteries-347-Thumbnail.jpg"
+    }
+  ]
+}
